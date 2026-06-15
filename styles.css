@@ -1,0 +1,94 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Garamond;
+  color: #000;
+}
+
+.bg {
+  background: url(IMG_6521.jpeg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  width: 100vw;
+  position: fixed;
+  z-index: -1;
+}
+
+body{
+  display: block;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 10%;
+}
+
+header{
+  display: block;
+  align-items: center;
+  text-align: center;
+  padding-top: 20px;
+}
+
+.title{
+  padding-top: 20px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  font-size: 28px;
+}
+
+.subheading{
+  font-size: 18px;
+}
+
+.container{
+  padding-top: 5%;
+  padding-left: 10%;
+  padding-right: 10%;
+}
+
+.wrapper{
+  background: rgba(0, 0, 0, 0.092);
+  border: 2px solid rgba(255, 255, 255, .2);
+  backdrop-filter:blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+  color: #fff;
+  border-radius: 10px;
+  padding: 30px 20px;
+}
+
+.wrapper p{
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.end{
+  text-align: right;
+}
+
+.image{
+  display: flex;
+  justify-content: center;
+}
+
+img{
+  width: 50%;
+}
+
+.text{
+  text-align: justify;
+  font-weight: bold;
+  text-indent: 10px;
+}
+
+@media only screen and (max-width: 750px) and (-webkit-min-device-pixel-ratio: 2) {
+  img{
+    width: 100%;
+  }
+
+  .container{
+    padding-top: 10%;
+  }
+}
